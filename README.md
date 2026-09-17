@@ -9,16 +9,3 @@ This is an [Expo](https://expo.dev) project
 
 3. Networking
   ```All networking files are written in javascript. They handle hosting a room, joining a room, disconnecting from a room, etc.```
-
-## The Screens
-The app is seperated into the following screens:
-1. Home Screen
-2. Join Screen
-3. Lobby Screen
-4. Game Screen
-5. Settings Screen
-6. Profile Screen
-7. Guide Screen
-
-### Home Screen
-Contains routing buttons for hosting and joining, as well as the settings, profile, and guide
